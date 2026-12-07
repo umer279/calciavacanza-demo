@@ -1,0 +1,10 @@
+// Deploy su Cloudflare Workers (static assets): `npm run deploy:cf`
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "calciavacanza",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
